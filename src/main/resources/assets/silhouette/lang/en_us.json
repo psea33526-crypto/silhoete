@@ -1,0 +1,15 @@
+{
+  "command.silhouette.invited": "The invitation has been accepted.",
+  "command.silhouette.spawned": "Silhouette spawned.",
+  "command.silhouette.reset": "Horror state reset.",
+  "command.silhouette.fear_set": "Fear set to %s.",
+  "command.silhouette.phase_set": "Phase set to %s.",
+  "command.silhouette.status": "Phase %s, fear %s, phase ticks %s.",
+  "command.silhouette.unknown_phase": "Unknown phase: %s.",
+  "block.silhouette.invitation_bed": "Invitation Bed",
+  "block.silhouette.final_door": "Final Door",
+  "item.silhouette.invitation_bed": "Invitation Bed",
+  "item.silhouette.final_door": "Final Door",
+  "entity.silhouette.silhouette": "Silhouette",
+  "key.categories.silhouette": "Silhouette Horror"
+}

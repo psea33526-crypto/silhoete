@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "silhouette",
+  "version": "${version}",
+  "name": "Silhouette",
+  "description": "A psychological horror scaffold centered on the Silhouette.",
+  "authors": [
+    "HR1"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.hr1.silhouette.SilhouetteMod"
+    ],
+    "client": [
+      "com.hr1.silhouette.client.SilhouetteClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
